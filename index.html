@@ -3,10 +3,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skyi 0.9</title>
-<meta name="description" content="A small AI model fine-tuned from Qwen2.5 3B. Built with Qwen.">
+<meta name="description" content="A small AI assistant for Apple Silicon Macs. Built with Qwen.">
 <style>
   body { margin:0; background:#000; color:#f5f5f5; font:16px/1.65 -apple-system, system-ui, sans-serif; }
   main { max-width:34rem; margin:0 auto; padding:3rem 1.25rem; display:flex; flex-direction:column; gap:1rem; }
+  h2 { margin:0; font-size:18px; font-weight:500; }
   h1 { margin:0; font-weight:500; } p { margin:0; }
   table { border-collapse:collapse; font-size:14px; }
   th, td { text-align:left; vertical-align:top; padding:.45rem .6rem .45rem 0; border-bottom:1px solid #222; }
@@ -17,22 +18,20 @@
 <main>
 <h1>Skyi 0.9</h1>
 
-  <p>A small AI model for Apple Silicon Macs, made by fine-tuning Qwen2.5 3B. <b>Built with Qwen.</b></p>
+  <p>A small AI assistant that runs on your own Mac, with chat, bots and web search. <b>Built with Qwen:</b> we used a really small version of Qwen as the base.</p>
   <table>
-    <tr><th>Base model</th><td>Qwen2.5-3B-Instruct, 4-bit</td></tr>
-    <tr><th>Total parameters</th><td>about 3.09 billion</td></tr>
-    <tr><th>Parameters trained for Skyi</th><td>about 2.49 million (under 0.1%)</td></tr>
-    <tr><th>Method</th><td>LoRA, 6 layers, rank 8</td></tr>
-    <tr><th>Selection</th><td>Evolution: many candidates trained, the best kept</td></tr>
-    <tr><th>Score</th><td>97.5% on a 20-question test (untrained: 92.1%)</td></tr>
+    <tr><th>Trained for Skyi</th><td>about 2.49 million parameters</td></tr>
+    <tr><th>Method</th><td>Evolution: many versions trained, the best kept</td></tr>
+    <tr><th>Test score</th><td>97.5% on a 20-question test</td></tr>
   </table>
-  <p class="note">The 20-question score was also used to pick the model, so it likely overstates how good it is. It can be wrong. It is not a doctor or a lawyer.</p>
+  <p class="note">That test was also used to pick the model, so it likely overstates how good it is. It can be wrong. It is not a doctor or a lawyer.</p>
   
-  <a href="skyi-0.9.zip" download class="button">Download Skyi 0.9 (about 10 MB)</a>
-  <p class="note">For Apple Silicon Macs. The download is Skyi's trained layer; the base model (about 1.7 GB) comes from Hugging Face the first time you run it. Research and evaluation use only: <a href="license.txt" style="color:inherit">licence</a>.</p>
+  <a href="skyi-0.9.zip" download class="button">Download Skyi 0.9</a>
+  <p class="note">For Apple Silicon Macs. Research and evaluation use only: <a href="license.txt" style="color:inherit">licence</a>.</p>
 
-<p>To run it, unzip, open Terminal in the folder and enter:</p>
-<pre>pip install mlx-lm
-mlx_lm.chat --model mlx-community/Qwen2.5-3B-Instruct-4bit --adapter-path .</pre>
+<h2>Run it</h2>
+<p>Easiest: paste this into Terminal. It downloads Skyi, sets it up and opens it.</p>
+<pre>cd ~ &amp;&amp; curl -L https://github.com/rithvikmalladi15-web/skyi/raw/main/skyi-0.9.zip -o skyi.zip &amp;&amp; unzip -qo skyi.zip &amp;&amp; ./skyi/start.sh</pre>
+<p class="note">Or download the zip, open it and double-click “Start Skyi.command”. If macOS blocks it, go to System Settings → Privacy &amp; Security → Open Anyway. The first run downloads about 2.5 GB.</p>
 </main>
 </html>
