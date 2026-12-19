@@ -2,6 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='black'/><circle cx='16' cy='16' r='8' fill='none' stroke='white' stroke-width='2'/><path d='M3 17Q16 23 29 17' fill='none' stroke='white' stroke-width='2'/></svg>">
 <title>Skyi 0.9</title>
 <meta name="description" content="A small AI assistant for Apple Silicon Macs. Built with Qwen.">
 <style>
@@ -16,9 +17,27 @@
   pre { margin:0; padding:.9rem; background:#0a0a0a; border:1px solid #222; border-radius:.7rem; overflow-x:auto; font-size:13px; }
 </style>
 <main>
-<h1>Skyi 0.9</h1>
+<div style="text-align:center"><svg width="128" height="86" viewBox="0 0 120 80" fill="none" aria-hidden="true">
+        <defs><radialGradient id="glow"><stop offset=".35" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="60" cy="40" r="34" fill="url(#glow)"/>
+        <g stroke="#f5f5f5" stroke-linecap="round">
+          <path d="M36 42C34 8 86 8 84 42" stroke-width="3" opacity=".85"/>
+          <path d="M31 42C28 0 92 0 89 42" stroke-width=".8" opacity=".35"/>
+          <path d="M42 46C46 66 74 66 78 46" stroke-width="1.2" opacity=".5"/>
+        </g>
+        <circle cx="60" cy="40" r="19" fill="#000" stroke="#fff" stroke-width="1.4"/>
+        <g stroke="#f5f5f5" stroke-linecap="round" fill="none">
+          <path d="M4 40C24 46 40 49 60 49S96 46 116 40" stroke-width="2.4"/>
+          <path d="M12 45C30 54 44 56 60 56S90 54 108 45" stroke-width="1" opacity=".5"/>
+          <path d="M20 37C30 40 36 42 44 43M76 43C84 42 90 40 100 37" stroke-width=".8" opacity=".6"/>
+        </g>
+      </svg><h1>Skyi 0.9</h1></div>
 
   <p>A small AI assistant that runs on your own Mac, with chat, bots and web search. <b>Built with Qwen:</b> we used a really small version of Qwen as the base.</p>
+  <h2>How it was made</h2>
+  <p>Skyi was built and trained on a MacBook Air with 16 GB of memory. That is why it starts from a really small version of Qwen: it had to fit on a laptop.</p>
+  <p>The model uses about 3 billion parameters to answer. Training changed only about 2.5 million of them, and those are the core of what makes Skyi different. We trained 26 versions and kept the best one.</p>
+  <p>On our 20-question test the score rose from 92.1% to 97.5%.</p>
   <table>
     <tr><th>Trained for Skyi</th><td>about 2.49 million parameters</td></tr>
     <tr><th>Method</th><td>Evolution: many versions trained, the best kept</td></tr>
